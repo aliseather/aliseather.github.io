@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网站排名_网站排名优化方法_网站排名查询工具</title>
+<meta name="description" content="网站排名是网站竞争力的核心指标。擎麓网络提供网站排名诊断、关键词布局、内容优化与查询工具，助企业提升网站排名效果。">
+<meta name="keywords" content="网站排名,网站排名优化,网站排名查询,关键词排名">
+<meta name="theme-color" content="#1d3b6b">
+<link rel="canonical" href="https://www.qinglu-seo.example/">
+<style>
+:root{
+  --brand:#1d3b6b;
+  --brand-2:#2f6fb3;
+  --brand-soft:#e8f0fa;
+  --accent:#f0a02a;
+  --ink:#17212f;
+  --ink-2:#4a5768;
+  --line:#d8e1ec;
+  --bg:#f6f9fd;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(29,59,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.5rem;}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap;}
+.nav a{color:var(--ink-2);font-weight:600;font-size:.94rem;padding:.25rem 0;border-bottom:2px solid transparent;}
+.nav a:hover{color:var(--brand);border-bottom-color:var(--brand-2);text-decoration:none;}
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(47,111,179,.22),transparent 70%),
+    linear-gradient(160deg,#16305a,#1d3b6b 55%,#24507f);
+  color:#eaf2fb;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,7vw,5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#9fc4ea;border:1px solid rgba(159,196,234,.45);border-radius:999px;padding:.15rem .8rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.6vw,2.85rem);line-height:1.28;margin:.9rem 0 .8rem;}
+.hero p{color:#cfe0f3;max-width:44ch;margin:0 0 1.4rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#291d00;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(240,160,42,.35);text-decoration:none;}
+.btn-ghost{background:transparent;color:#eaf2fb;border-color:rgba(234,242,251,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;}
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.rank-list li{display:flex;justify-content:space-between;gap:.8rem;font-size:.9rem;color:#dbe9f8;align-items:baseline;}
+.rank-list .bar{height:7px;border-radius:999px;background:rgba(255,255,255,.18);overflow:hidden;width:100%;margin-top:.3rem;}
+.rank-list .bar span{display:block;height:100%;background:linear-gradient(90deg,#7fb8f0,var(--accent));border-radius:999px;}
+.rank-item{flex:1;}
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-title{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--brand);}
+.section-lead{color:var(--ink-2);max-width:62ch;margin:0 0 1.8rem;}
+/* tools */
+.tool-panel{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.tool-row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;}
+.tool-row input[type="search"]{
+  flex:1 1 260px;min-width:200px;padding:.7rem .95rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.tool-row input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .9rem;font-size:.85rem;cursor:pointer;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.tool-msg{margin:.9rem 0 0;font-size:.88rem;color:var(--ink-2);min-height:1.4em;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem;margin-top:1.4rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(29,59,107,.06);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cde4;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card h3{font-size:1.02rem;margin:0;color:var(--brand);line-height:1.45;}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;
+  background:var(--brand-soft);color:var(--brand);border-radius:6px;padding:.12rem .5rem;
+}
+.card-foot{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:auto;padding-top:.5rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfdff;color:var(--brand);border-radius:8px;
+  font-size:.8rem;font-weight:700;padding:.32rem .7rem;cursor:pointer;transition:all .18s ease;
+}
+.mini-btn:hover{background:var(--brand-soft);border-color:var(--brand-2);}
+.mini-btn.is-liked{background:#fdeef0;border-color:#e8a0ab;color:#b5374a;}
+.mini-btn.is-saved{background:#eefaf2;border-color:#95cfae;color:#1f7a4d;}
+.like-count{font-variant-numeric:tabular-nums;font-size:.82rem;color:var(--ink-2);}
+/* factors */
+.factor-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;}
+.factor{
+  background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1rem 1.1rem;
+}
+.factor h3{margin:0 0 .35rem;font-size:1rem;color:var(--brand);}
+.factor p{margin:0;font-size:.9rem;color:var(--ink-2);}
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:step;}
+.step{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1.1rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:inline-block;font-size:.8rem;font-weight:800;color:#fff;background:var(--brand);
+  border-radius:8px;padding:.05rem .45rem;margin-bottom:.5rem;
+}
+.step h3{margin:0 0 .3rem;font-size:.98rem;color:var(--brand);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+/* faq */
+.faq{display:grid;gap:.7rem;}
+details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+}
+details[open]{border-color:#b9cde4;box-shadow:0 6px 18px rgba(29,59,107,.07);}
+summary{cursor:pointer;font-weight:700;color:var(--brand);padding:.75rem 1rem;font-size:.96rem;list-style:none;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";float:right;color:var(--brand-2);font-weight:800;}
+details[open] summary::after{content:"－";}
+details .answer{padding:0 1rem .9rem;font-size:.92rem;color:var(--ink-2);}
+/* notice */
+.notice{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:center;
+  background:linear-gradient(150deg,#eef5fc,#f8fbff);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+}
+.notice img{border-radius:12px;box-shadow:var(--shadow);}
+.notice h2{margin-top:0;}
+/* footer */
+.site-footer{background:#12233d;color:#c3d5e9;padding:2.2rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .6rem;}
+.site-footer p,.site-footer li{font-size:.86rem;color:#a9bfd8;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;}
+.site-footer a{color:#a9bfd8;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:.9rem;font-size:.8rem;color:#8ba4c0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,12px);
+  background:#12233d;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:70;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .notice{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav{
+    display:none;flex-direction:column;align-items:flex-start;gap:.15rem;
+    width:100%;padding:.6rem 0 .8rem;border-top:1px solid var(--line);
+  }
+  .nav.open{display:flex;}
+  .nav a{width:100%;padding:.5rem .2rem;}
+  .header-bar{flex-wrap:wrap;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-card{padding:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"擎麓网络",
+  "alternateName":"网站排名",
+  "url":"https://www.qinglu-seo.example/",
+  "description":"擎麓网络专注网站排名诊断、关键词布局与网站排名查询工具，帮助企业系统提升网站排名表现。",
+  "areaServed":"CN",
+  "slogan":"让每一次搜索都抵达你的网站",
+  "foundingDate":"2016-03-18",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"商务咨询",
+    "telephone":"400-820-7xxx",
+    "email":"service@qinglu-seo.example",
+    "availableLanguage":["zh-CN"]
+  },
+  "sameAs":["https://www.qinglu-seo.example/rank-guide"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a href="#top" class="logo" aria-label="网站排名 首页">
+      <span class="logo-mark" aria-hidden="true">排</span>
+      擎麓网络
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="页面导航">
+      <a href="#tool">排名查询</a>
+      <a href="#factors">排名因素</a>
+      <a href="#cases">优化案例</a>
+      <a href="#steps">实施流程</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Search Ranking · 2026</span>
+        <h1 id="heroTitle">网站排名，是流量与信任的起点</h1>
+        <p>每一次关键词搜索背后，都是用户的真实需求。擎麓网络以数据诊断、内容重构与结构化布局为核心，帮助企业把网站排名从偶发波动变成稳定增长。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tool">开始排名诊断</a>
+          <a class="btn btn-ghost" href="#factors">了解排名因素</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="排名趋势示意">
+        <h2>季度网站排名提升示意</h2>
+        <ul class="rank-list">
+          <li><div class="rank-item">行业核心词<div class="bar"><span style="width:86%"></span></div></div><b>第 3 位</b></li>
+          <li><div class="rank-item">区域长尾词<div class="bar"><span style="width:72%"></span></div></div><b>第 5 位</b></li>
+          <li><div class="rank-item">产品对比词<div class="bar"><span style="width:64%"></span></div></div><b>第 7 位</b></li>
+          <li><div class="rank-item">问答型搜索词<div class="bar"><span style="width:55%"></span></div></div><b>第 9 位</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="tool" aria-labelledby="toolTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="toolTitle">网站排名查询与内容筛选</h2>
+      <p class="section-lead">输入行业或关键词，快速查看与网站排名相关的服务方向与优化案例。支持按主题标签筛选，结果即时反馈，帮助你在众多方案中定位优先级。</p>
+      <div class="tool-panel">
+        <div class="tool-row">
+          <input type="search" id="rankSearch" placeholder="例如：网站排名、关键词布局、移动端适配" aria-label="搜索网站排名相关内容" autocomplete="off">
+          <button class="btn btn-primary" id="rankSearchBtn" type="button">检索</button>
+        </div>
+        <div class="chips" id="chipBar" role="group" aria-label="主题筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="诊断" aria-pressed="false">诊断</button>
+          <button class="chip" type="button" data-tag="内容" aria-pressed="false">内容</button>
+          <button class="chip" type="button" data-tag="技术" aria-pressed="false">技术</button>
+          <button class="chip" type="button" data-tag="本地" aria-pressed="false">本地</button>
+        </div>
+        <p class="tool-msg" id="toolMsg" role="status" aria-live="polite">共 6 条网站排名相关方案，点击标签可缩小范围。</p>
+        <div class="cards" id="cardList">
+          <article class="card" data-tag="诊断" data-keywords="网站排名 诊断 体检 基线">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="网站排名诊断仪表盘展示关键词位次与流量趋势" loading="lazy">
+            <div class="card-body">
+              <span class="tag">诊断</span>
+              <h3>网站排名健康体检</h3>
+              <p>梳理站点收录、抓取频次与关键词位次分布，形成可执行的网站排名基线报告。</p>
+              <div class="card-foot">
+                <button class="mini-btn like-btn" type="button">赞 <span class="like-count">128</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="card" data-tag="内容" data-keywords="网站排名 内容 栏目 页面">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="内容团队在讨论网站排名关键词布局与栏目规划" loading="lazy">
+            <div class="card-body">
+              <span class="tag">内容</span>
+              <h3>关键词与内容重构</h3>
+              <p>围绕搜索意图重建栏目结构，让每个页面承担清晰的网站排名任务，减少内部竞争。</p>
+              <div class="card-foot">
+                <button class="mini-btn like-btn" type="button">赞 <span class="like-count">96</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="card" data-tag="技术" data-keywords="网站排名 技术 速度 索引">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=70" alt="开发者检查网站排名相关的页面速度与索引问题" loading="lazy">
+            <div class="card-body">
+              <span class="tag">技术</span>
+              <h3>速度与索引优化</h3>
+              <p>压缩资源、优化渲染路径与站点地图，让搜索引擎更快理解页面，为网站排名提速。</p>
+              <div class="card-foot">
+                <button class="mini-btn like-btn" type="button">赞 <span class="like-count">84</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="card" data-tag="本地" data-keywords="网站排名 本地 区域 地图">
+            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=70" alt="本地商户页面展示区域网站排名与地图信息" loading="lazy">
+            <div class="card-body">
+              <span class="tag">本地</span>
+              <h3>区域化网站排名布局</h3>
+              <p>为多城市业务建立清晰的区域页面体系，让本地搜索结果的网站排名更稳定。</p>
+              <div class="card-foot">
+                <button class="mini-btn like-btn" type="button">赞 <span class="like-count">72</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="card" data-tag="诊断" data-keywords="网站排名 竞品 对比 监测">
+            <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=800&q=70" alt="对比图表呈现多个站点网站排名的月度变化" loading="lazy">
+            <div class="card-body">
+              <span class="tag">诊断</span>
+              <h3>竞品排名对照监测</h3>
+              <p>以周为粒度追踪重点词位次，识别对手内容缺口，找到网站排名可突破的位置。</p>
+              <div class="card-foot">
+                <button class="mini-btn like-btn" type="button">赞 <span class="like-count">63</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </article>
+          <article class="card" data-tag="内容" data-keywords="网站排名 问答 长尾 结构化">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="结构化问答内容帮助网站排名覆盖更多长尾搜索需求" loading="lazy">
+            <div class="card-body">
+              <span class="tag">内容</span>
+              <h3>结构化问答增益</h3>
+              <p>用清晰的问答模块与标注，提升页面被直接呈现的机会，放大网站排名长尾收益。</p>
+              <div class="card-foot">
+                <button class="mini-btn like-btn" type="button">赞 <span class="like-count">57</span></button>
+                <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="factors" aria-labelledby="factorsTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="factorsTitle">决定网站排名的四类核心因素</h2>
+      <p class="section-lead">网站排名并非单一算法打分，而是内容价值、技术可用性与用户行为的合力结果。我们把它拆成四块可测量的部分，便于逐项改善。</p>
+      <div class="factor-grid">
+        <div class="factor">
+          <h3>页面与搜索意图匹配</h3>
+          <p>标题、首屏信息与正文能否一句话回应用户问题，直接影响网站排名的点击表现与停留时长。</p>
+        </div>
+        <div class="factor">
+          <h3>站点结构与内链传递</h3>
+          <p>清晰的层级与合理的内链，让权重集中到关键页面，避免同主题页面互相稀释网站排名。</p>
+        </div>
+        <div class="factor">
+          <h3>技术体验与可抓取性</h3>
+          <p>移动端适配、加载速度、结构化数据与规范链接，是网站排名能否稳定进入前列的基础条件。</p>
+        </div>
+        <div class="factor">
+          <h3>内容更新与口碑累积</h3>
+          <p>持续更新的专业内容与被引用的行业口碑，会在时间维度上持续抬高网站排名的竞争门槛。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="casesTitle">网站排名优化的实践要点</h2>
+      <div class="notice">
+        <div>
+          <h3>从“排上去”到“留得住”</h3>
+          <p>我们服务过制造、教育、本地服务等不同行业团队，共同的难点不是缺少关键词，而是缺少可持续的执行节奏。多数团队在诊断后，会先把网站排名目标拆解为季度主题词、月度栏目任务与周度技术检查。</p>
+          <p>在这个过程中，页面加载时间缩短、内链层级理顺、问答内容补齐，往往比反复修改标题更快带来网站排名的正向变化。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="团队在会议中复盘网站排名数据并制定下一季度优化主题" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="stepsTitle">网站排名优化实施流程</h2>
+      <p class="section-lead">四个阶段、十二项交付，让网站排名改善有据可查，也便于团队内部协作与复盘。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>基线与关键词盘点</h3>
+          <p>建立现有网站排名基线，明确核心词、长尾词与品牌词的分工。</p>
+        </div>
+        <div class="step">
+          <h3>结构与内容重构</h3>
+          <p>调整栏目层级，补充关键页面内容，修正重复与缺失。</p>
+        </div>
+        <div class="step">
+          <h3>技术与体验加固</h3>
+          <p>处理速度、移动端、索引与结构化数据，确保网站排名技术面达标。</p>
+        </div>
+        <div class="step">
+          <h3>监测与持续迭代</h3>
+          <p>按周追踪网站排名波动，围绕数据变化安排下一轮内容生产。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="faqTitle">关于网站排名的常见问答</h2>
+      <div class="faq">
+        <details open>
+          <summary>网站排名多久能看到变化？</summary>
+          <div class="answer">与行业竞争度、站点基础和技术整改幅度有关。一般技术类修正会在数周内反映在收录与展示上，内容与结构类调整通常需要一个完整季度才能看到稳定的网站排名提升。</div>
+        </details>
+        <details>
+          <summary>新网站怎样快速获得网站排名？</summary>
+          <div class="answer">新站应先保证被正确抓取与收录，再围绕少量高相关长尾词产出完整页面。比起铺大量空洞页面，先让十到二十个页面真正解答问题，对网站排名更有帮助。</div>
+        </details>
+        <details>
+          <summary>网站排名下降先排查什么？</summary>
+          <div class="answer">建议依次检查抓取与索引状态、页面是否被误改或下线、模板是否影响核心内容呈现、以及近期是否集中修改了标题与结构。多数波动能在日志与站点地图中找到线索。</div>
+        </details>
+        <details>
+          <summary>排名数据应该看哪些指标？</summary>
+          <div class="answer">除了平均位次，还要看关键词覆盖数量、展示次数、点击率与落地页的停留表现。只用单一标题词衡量网站排名，容易忽略真正带来转化的长尾流量。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>擎麓网络</h3>
+        <p>专注网站排名诊断、关键词布局与可持续内容体系搭建，为中小企业提供清晰、可复盘的搜索增长支持。</p>
+      </div>
+      <div>
+        <h3>快速定位</h3>
+        <ul>
+          <li><a href="#tool">网站排名查询</a></li>
+          <li><a href="#factors">排名因素解析</a></li>
+          <li><a href="#steps">实施流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>电话：400-820-7xxx</li>
+          <li>邮箱：service@qinglu-seo.example</li>
+          <li>服务时间：周一至周五 9:30–18:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 擎麓网络 · 网站排名优化服务</span>
+      <span>内容仅用于网站排名方法的参考与交流</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.querySelector('.nav-toggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput=document.getElementById('rankSearch');
+  var searchBtn=document.getElementById('rankSearchBtn');
+  var msg=document.getElementById('toolMsg');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tagOk=activeTag==='all'||card.dataset.tag===activeTag;
+      var text=(card.textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var visible=tagOk&&qOk;
+      card.style.display=visible?'':'none';
+      if(visible) shown++;
+    });
+    if(shown===0){
+      msg.textContent='没有匹配“'+(q||activeTag)+'”的结果，试试更换关键词或查看全部分类。';
+    }else{
+      msg.textContent='共 '+shown+' 条网站排名相关方案'+(activeTag!=='all'?'（分类：'+activeTag+'）':'')+(q?'，关键词：“'+q+'”':'')+'。';
+    }
+  }
+  searchBtn.addEventListener('click',function(){applyFilter();showToast('已按关键词筛选结果');});
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.like-count');
+      var current=parseInt(countEl.textContent,10);
+      if(btn.classList.contains('is-liked')){
+        countEl.textContent=current-1;
+        btn.classList.remove('is-liked');
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        countEl.textContent=current+1;
+        btn.classList.add('is-liked');
+        btn.setAttribute('aria-pressed','true');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已收藏该网站排名方案':'已取消收藏');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
