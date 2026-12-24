@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色妮gucci官网_色妮gucci官网首页_色妮gucci官网专区</title>
+<meta name="description" content="色妮gucci官网首页与专区，汇集品牌介绍、精选系列、门店服务与最新资讯，呈现细腻工艺与日常穿搭灵感。">
+<meta name="keywords" content="色妮gucci官网">
+<link rel="canonical" href="https://www.seni-gucci.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "色妮gucci官网",
+  "url": "https://www.seni-gucci.example/",
+  "description": "色妮gucci官网品牌展示与专区导览页面。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "色妮gucci官网",
+  "url": "https://www.seni-gucci.example/"
+}
+</script>
+<style>
+:root{
+  --brand:#0f5f57;
+  --brand-2:#1a8a7a;
+  --accent:#d7a54a;
+  --ink:#17211f;
+  --muted:#56645f;
+  --line:#dbe4e1;
+  --paper:#f5f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(15,95,87,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,247,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);
+  border-radius:12px;background:var(--card);cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;align-items:center;
+}
+.main-nav a{
+  display:block;padding:.55rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--muted);transition:.22s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e6f1ee;color:var(--brand)}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:.55rem 1.1rem !important;
+}
+.nav-cta:hover{background:var(--brand-2) !important}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0d4e48 0%,#136b60 55%,#1f9484 100%);
+  color:#eef7f5;padding:5rem 0 6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-18vw;
+  width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(215,165,74,.34),transparent 66%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent);border:1px solid rgba(215,165,74,.5);
+  padding:.34rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1.22;margin:0 0 1rem;font-weight:800;
+}
+.hero p{font-size:clamp(1rem,1.4vw,1.1rem);color:#d5eae6;max-width:56ch;margin:0 0 1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.82rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#26210f}
+.btn-primary:hover{background:#e8bb68;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-visual{
+  border-radius:26px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:2.6rem;position:relative;z-index:1;
+}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:.9rem 1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--accent)}
+.stat span{font-size:.86rem;color:#cfe6e1}
+
+/* Sections */
+.section{padding:4.4rem 0}
+.section-alt{background:var(--card)}
+.section-head{max-width:720px;margin-bottom:2.4rem}
+.section-head h2{
+  font-size:clamp(1.5rem,2.8vw,2.1rem);margin:0 0 .7rem;line-height:1.3;
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;
+  background:var(--accent);margin-top:.85rem;
+}
+.section-head p{color:var(--muted);margin:1rem 0 0}
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:.25s;
+}
+.section-alt .card{background:var(--paper)}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(15,95,87,.15);border-color:#b9d5ce}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card .badge{
+  display:inline-block;font-size:.74rem;letter-spacing:1px;color:var(--brand);
+  background:#e3f0ec;border-radius:999px;padding:.22rem .7rem;margin-bottom:.7rem;
+}
+
+/* Featured */
+.feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.feature{
+  border-radius:var(--radius);overflow:hidden;background:var(--card);
+  border:1px solid var(--line);box-shadow:var(--shadow);transition:.25s;
+  display:flex;flex-direction:column;
+}
+.feature:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(15,95,87,.16)}
+.feature img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.feature-body{padding:1.3rem 1.4rem 1.5rem;flex:1;display:flex;flex-direction:column}
+.feature-body h3{margin:0 0 .55rem;font-size:1.1rem}
+.feature-body p{margin:0 0 1rem;color:var(--muted);font-size:.94rem;flex:1}
+.feature-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.85rem;color:var(--muted)}
+.chip{
+  border:1px solid var(--line);background:#f1f7f5;border-radius:999px;
+  padding:.3rem .8rem;cursor:pointer;color:var(--brand);transition:.2s;
+}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:hover{border-color:var(--brand)}
+
+/* Filters / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.8rem;
+}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.75rem 1rem .75rem 2.6rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,95,87,.14)}
+.search-box::before{
+  content:"⌕";position:absolute;left:1rem;top:50%;transform:translateY(-50%);
+  font-size:1.15rem;color:var(--muted);
+}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.empty-state{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* Process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:block;font-size:1.5rem;font-weight:800;color:var(--accent);
+  margin-bottom:.5rem;letter-spacing:1px;
+}
+.step h3{margin:0 0 .5rem;font-size:1.02rem}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;
+}
+.faq-item button{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1.05rem 1.3rem;font-weight:600;font-size:1rem;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item button::after{content:"+";font-size:1.3rem;color:var(--brand);transition:.25s}
+.faq-item.open button::after{transform:rotate(45deg)}
+.faq-panel{display:none;padding:0 1.3rem 1.15rem;color:var(--muted);font-size:.95rem}
+.faq-item.open .faq-panel{display:block}
+
+/* Interaction strip */
+.interact{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-top:1.6rem;
+}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.6rem 1.2rem;
+  border-radius:999px;border:1px solid var(--line);background:var(--card);
+  color:var(--ink);cursor:pointer;transition:.22s;font-size:.92rem;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand)}
+.action-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.action-btn.liked{background:#f1d8d8;color:#8f2c3a;border-color:#e2b5b5}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#172a27;color:#eaf6f3;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0f5f57,#1a8a7a);color:#eef7f5;
+  border-radius:24px;padding:2.8rem 2rem;text-align:center;
+  box-shadow:0 20px 48px rgba(15,95,87,.22);
+}
+.cta-band h2{margin:0 0 .8rem;font-size:clamp(1.4rem,2.6vw,2rem)}
+.cta-band p{margin:0 auto 1.6rem;max-width:620px;color:#d3e9e5}
+
+/* Footer */
+.site-footer{background:#0d2b27;color:#b9d3cd;padding:3rem 0 1.6rem;margin-top:4rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+.site-footer p{font-size:.9rem;margin:0;color:#9dbdb6}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#86a8a1;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(15,95,87,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* Media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:560px}
+  .grid-3,.feature-list{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 16px 30px rgba(15,95,87,.10);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{padding:.7rem .9rem}
+  .nav-cta{text-align:center}
+  .hero{padding:3.4rem 0 4.2rem}
+  .hero-stats{grid-template-columns:1fr}
+  .grid-3,.grid-2,.feature-list,.process{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:3.2rem 0}
+  .cta-band{padding:2.2rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="色妮gucci官网 首页">
+      <span class="logo-mark">S</span>
+      <span>色妮gucci官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌解读</a></li>
+        <li><a href="#series">精选系列</a></li>
+        <li><a href="#craft">工艺细节</a></li>
+        <li><a href="#service">门店服务</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact" class="nav-cta">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Brand Showcase 2026</span>
+          <h1 id="hero-title">色妮gucci官网，让细腻配色与日常穿搭自然相遇</h1>
+          <p>色妮gucci官网以克制的色彩语言、可长期陪伴的材质与贴近生活的设计，呈现品牌在配饰、成衣与生活物件上的完整面貌。这里不是简单的商品陈列，而是一份关于搭配、工艺与服务的持续记录。</p>
+          <div class="hero-actions">
+            <a href="#series" class="btn btn-primary">浏览精选系列</a>
+            <a href="#about" class="btn btn-ghost">了解品牌故事</a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1100&q=80" alt="色妮gucci官网精选配饰与成衣的搭配展示" loading="eager">
+        </figure>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>28</strong><span>年风格沉淀</span></div>
+        <div class="stat"><strong>64</strong><span>城市服务网点</span></div>
+        <div class="stat"><strong>120+</strong><span>当季在售款式</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="about-title">色妮gucci官网的品牌解读</h2>
+        <p>品牌自创立起便相信，真正的风格不依赖夸张符号，而来自对颜色、比例与触感的反复推敲。色妮gucci官网将这些年积累的设计经验整理为清晰可见的内容，帮助访客在选购前建立完整认知。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="badge">理念</span>
+          <h3>配色是风格的起点</h3>
+          <p>色妮gucci官网以低饱和主色搭配高辨识点缀色，形成稳定而耐看的视觉体系。每一季的色盘都围绕通勤、旅行与假日三种生活场景展开，减少选择负担。</p>
+        </article>
+        <article class="card">
+          <span class="badge">材质</span>
+          <h3>经得起时间的触感</h3>
+          <p>从柔软皮质到透气织物，品牌在选料阶段便设定耐磨与手感双重标准。色妮gucci官网的每一件展示单品都标注主要材质与日常养护建议，让使用更安心。</p>
+        </article>
+        <article class="card">
+          <span class="badge">人群</span>
+          <h3>为真实日常而设计</h3>
+          <p>面向注重效率与细节的城市人群，色妮gucci官网关注的是搭配自由度与携带体验。单品之间可互相组合，让一套衣橱支撑多场景出行。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="series" aria-labelledby="series-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="series-title">色妮gucci官网精选系列</h2>
+        <p>按场景与材质快速浏览当季内容。输入关键词或切换标签即可在前端实时筛选，结果会即时更新，帮助你在色妮gucci官网更快找到心仪单品。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索系列关键词</label>
+          <input id="searchInput" type="search" placeholder="搜索系列、材质或场景…" autocomplete="off">
+        </div>
+        <div class="filter-chips" role="group" aria-label="系列标签筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="配饰" aria-pressed="false">配饰</button>
+          <button class="chip" type="button" data-filter="成衣" aria-pressed="false">成衣</button>
+          <button class="chip" type="button" data-filter="生活" aria-pressed="false">生活</button>
+        </div>
+      </div>
+
+      <div class="feature-list" id="featureList">
+
+        <article class="feature" data-tags="配饰 皮质">
+          <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" alt="色妮gucci官网皮质手提包系列展示" loading="lazy">
+          <div class="feature-body">
+            <h3>云杉绿皮质手提系列</h3>
+            <p>以沉稳绿调与哑光金扣组合，包身线条简洁，内部设有分区收纳。适合商务通勤与周末短途出行，肩带可拆卸。</p>
+            <div class="feature-meta">
+              <span>配饰 · 皮质</span>
+              <button class="chip" type="button" aria-pressed="false" data-like>♡ 12</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tags="成衣 针织">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="色妮gucci官网秋冬针织成衣系列陈列" loading="lazy">
+          <div class="feature-body">
+            <h3>暖沙针织叠穿系列</h3>
+            <p>选用细密羊毛混纺，触感柔顺且不易起球。领口与袖口做收边加固，适合与衬衫、皮衣叠穿，形成层次分明的秋冬造型。</p>
+            <div class="feature-meta">
+              <span>成衣 · 针织</span>
+              <button class="chip" type="button" aria-pressed="false" data-like>♡ 9</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tags="配饰 金属">
+          <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80" alt="色妮gucci官网金属质感首饰配饰特写" loading="lazy">
+          <div class="feature-body">
+            <h3>琥珀光环首饰组</h3>
+            <p>以暖色金属为基底，搭配半透琥珀质感元素，光线变化下呈现柔和层次。可单戴或与细链叠配，适合日常点亮造型。</p>
+            <div class="feature-meta">
+              <span>配饰 · 金属</span>
+              <button class="chip" type="button" aria-pressed="false" data-like>♡ 15</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tags="生活 家居">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="色妮gucci官网生活家居香氛与器物组合" loading="lazy">
+          <div class="feature-body">
+            <h3>静室香氛与器物组合</h3>
+            <p>围绕木质与柑橘调展开的生活系列，涵盖香氛、托盘与收纳盒。色妮gucci官网希望把品牌的配色习惯延伸到居家空间。</p>
+            <div class="feature-meta">
+              <span>生活 · 家居</span>
+              <button class="chip" type="button" aria-pressed="false" data-like>♡ 6</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tags="成衣 外套">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80" alt="色妮gucci官网外套系列户外穿着效果" loading="lazy">
+          <div class="feature-body">
+            <h3>雾蓝防风外套系列</h3>
+            <p>轻量面料配合防泼水处理，剪裁保留活动余量。适合城市通勤与周末郊游，收纳后可轻松放入随身包袋。</p>
+            <div class="feature-meta">
+              <span>成衣 · 外套</span>
+              <button class="chip" type="button" aria-pressed="false" data-like>♡ 11</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature" data-tags="配饰 织物">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80" alt="色妮gucci官网织物配饰与丝巾细节" loading="lazy">
+          <div class="feature-body">
+            <h3>印花丝巾与织物配件</h3>
+            <p>以几何色块与细线纹样为主的丝巾系列，可系于颈部、包袋或发间。色妮gucci官网提供多种系法示范，方便日常复用。</p>
+            <div class="feature-meta">
+              <span>配饰 · 织物</span>
+              <button class="chip" type="button" aria-pressed="false" data-like>♡ 8</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-state" id="emptyState">没有找到匹配的系列，请尝试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="craft" aria-labelledby="craft-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="craft-title">色妮gucci官网一直坚持的工艺细节</h2>
+        <p>从版型确认到成品检验，色妮gucci官网展示的每一件单品都经历完整流程。我们把关键节点公开，是希望访客在了解品牌的同时，也能理解一件商品为何值得被长期使用。</p>
+      </div>
+      <div class="process">
+        <article class="step">
+          <h3>色彩打样</h3>
+          <p>每季色盘先在面料上反复打样，确认在不同光线下的稳定表现，再进入正式生产环节。</p>
+        </article>
+        <article class="step">
+          <h3>版型调整</h3>
+          <p>依据真实穿着反馈修改肩线、袖长与包袋容量，让单品在多种体型与场景下都自然贴合。</p>
+        </article>
+        <article class="step">
+          <h3>缝制加固</h3>
+          <p>受力位置采用双重走线与隐藏加固，减少长期使用中的开线与变形风险。</p>
+        </article>
+        <article class="step">
+          <h3>成品检验</h3>
+          <p>逐件核对五金顺滑度、面料色差与配件完整性，色妮gucci官网对不合格品不予出库。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="service" aria-labelledby="service-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="service-title">色妮gucci官网的门店与服务网络</h2>
+        <p>线上浏览之外，色妮gucci官网同样重视线下的体验与售后。到店前可先查看服务内容，避免不必要的等待，让每次接触都更高效。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="badge">到店体验</span>
+          <h3>预约试穿与搭配建议</h3>
+          <p>门店提供一对一搭配咨询，可结合已有衣橱给出组合方案。色妮gucci官网建议提前预约，以便安排合适的试穿时间与库存准备。</p>
+        </article>
+        <article class="card">
+          <span class="badge">养护服务</span>
+          <h3>材质养护与清洁指引</h3>
+          <p>针对皮质、针织与金属配件给出分项养护建议，并提供基础清洁服务，帮助单品延长使用周期，减少不必要的替换。</p>
+        </article>
+        <article class="card">
+          <span class="badge">售后支持</span>
+          <h3>配件更换与维修对接</h3>
+          <p>五金件、肩带与拉链等常见易损部位可预约检修。色妮gucci官网会记录每件商品的售后进度，方便随时查询。</p>
+        </article>
+        <article class="card">
+          <span class="badge">线上协同</span>
+          <h3>远程咨询与到货提醒</h3>
+          <p>不便到店的访客可通过线上渠道获取尺码建议与到货通知，色妮gucci官网将持续更新门店库存与活动信息。</p>
+        </article>
+      </div>
+
+      <div class="interact" aria-label="页面互动">
+        <button class="action-btn" id="likeBtn" type="button" aria-pressed="false">♥ 点赞 <span id="likeCount">1286</span></button>
+        <button class="action-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="action-btn" id="copyBtn" type="button">⧉ 复制链接</button>
+        <button class="action-btn" id="shareBtn" type="button">➤ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">色妮gucci官网常见问答</h2>
+        <p>关于选购、尺码与服务的高频问题集中整理如下，点击即可展开查看。若仍存疑问，可通过页面底部渠道进一步联系。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">色妮gucci官网的系列多久更新一次？</button>
+          <div class="faq-panel"><p>品牌通常按季节推进更新，并结合实际穿着反馈进行中期补充。色妮gucci官网会在上新节点同步陈列内容与搭配说明，方便访客及时了解变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">线上看到的款式在门店一定有货吗？</button>
+          <div class="faq-panel"><p>门店库存会随销售动态变化。建议到店前先预约咨询，色妮gucci官网的服务人员可协助确认就近门店的可用库存与试穿安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">如何判断适合自己的尺码？</button>
+          <div class="faq-panel"><p>可结合常穿单品的实际尺寸与页面提供的版型说明判断。若涉及叠穿或宽松剪裁，建议预留适当余量，必要时向门店顾问确认具体数值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">皮质与针织单品应该怎样日常养护？</button>
+          <div class="faq-panel"><p>皮质建议避免长时间暴晒与受潮，日常用柔软干布擦拭；针织类清洗后平铺阴干，避免悬挂变形。色妮gucci官网门店可提供更细致的材质养护建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">维修与配件更换如何申请？</button>
+          <div class="faq-panel"><p>携带商品至就近服务网点即可登记，工作人员会检查易损部位并说明处理周期。色妮gucci官网的线上渠道也可协助预约，减少往返等待。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="contact-title">在色妮gucci官网开启你的下一次搭配计划</h2>
+        <p>无论是一次通勤造型的重新整理，还是为重要场合挑选合适的配饰，色妮gucci官网都准备了清晰的系列说明与服务入口，帮助你从容做出选择。</p>
+        <a href="#series" class="btn btn-primary">前往精选系列</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>色妮gucci官网</h3>
+        <p>以配色、材质与工艺为核心的品牌展示页面，持续记录系列更新、门店服务与搭配灵感。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌解读</a></li>
+          <li><a href="#series">精选系列</a></li>
+          <li><a href="#craft">工艺细节</a></li>
+          <li><a href="#service">门店服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#service">养护指引</a></li>
+          <li><a href="#service">售后对接</a></li>
+          <li><a href="#contact">预约咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系渠道</h3>
+        <ul>
+          <li><a href="#contact">预约到店</a></li>
+          <li><a href="#contact">到货提醒</a></li>
+          <li><a href="#contact">商户合作</a></li>
+          <li><a href="#contact">媒体联络</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 色妮gucci官网 版权所有</span>
+      <span>页面内容仅供参考，具体以门店实际服务为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 系列筛选 */
+  var featureList = document.getElementById('featureList');
+  var features = Array.prototype.slice.call(featureList.querySelectorAll('.feature'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    features.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchFilter = currentFilter === 'all' || tags.indexOf(currentFilter.toLowerCase()) > -1;
+      var matchQuery = !q || text.indexOf(q) > -1 || tags.indexOf(q) > -1;
+      var show = matchFilter && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 卡片点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var num = parseInt(btn.textContent.replace(/\D/g,''),10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♡ ' + (num - 1);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ ' + (num + 1);
+      }
+    });
+  });
+
+  /* 页面点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(likeCount.textContent,10);
+    if(pressed){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('liked');
+      likeCount.textContent = n - 1;
+    }else{
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('liked');
+      likeCount.textContent = n + 1;
+      showToast('感谢点赞，已收到你的支持');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    favBtn.classList.toggle('active', !pressed);
+    favBtn.textContent = pressed ? '☆ 收藏本页' : '★ 已收藏';
+    showToast(pressed ? '已取消收藏' : '已收藏本页内容');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    var title = document.title;
+    if(navigator.share){
+      navigator.share({title:title, url:url}).catch(function(){});
+    }else{
+      showToast('可分享地址：' + url);
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
